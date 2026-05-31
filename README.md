@@ -5,6 +5,8 @@ We are only focusing on opportunities located in the United States, Canada or re
 
 Feel free to contribute by submitting a pull request! You can find the contribution guidelines [here](https://github.com/mtlogs/summer-2024-opportunities/commit/a62ee0f12c6d96ef3c2d1ec40422f7f4db38ef07)!
 
+Canada-specific companion resource: [Hanzilla Jobs](https://jobs.hanzilla.co/internships/) is a free daily-updated board for Canadian students and recent grads looking for internships, co-ops, new grad, junior, and entry-level roles across tech, finance, engineering, business, sciences, arts/humanities, and other fields.
+
 | Name | Role | Location | Location Type | Role Type |
 | ---- | -------- | ------------- | ---- | --------- |
 | AT&T | [Senior Associate Accounting Leadership Development Program Co-Op](https://app.ripplematch.com/v2/public/job/dde2f294?from_page=company_branded_page&utm_source=Github&utm_medium=organic_social&utm_campaign=growth_github&utm_content=mt_repo&utm_term=null) | Dallas, TX, USA | In-Person | Co-op |
